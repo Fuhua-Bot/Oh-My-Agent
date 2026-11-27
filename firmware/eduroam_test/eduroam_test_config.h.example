@@ -1,0 +1,24 @@
+#pragma once
+
+// Copy this file to eduroam_test_config.h and fill in your campus settings.
+// eduroam_test_config.h is ignored by Git because it contains credentials.
+
+#define EDUROAM_TEST_SSID "eduroam"
+#define EDUROAM_TEST_HOSTNAME "agentmon-c5"
+
+// Common eduroam setup: PEAP + MSCHAPv2.
+// Use WPA2_AUTH_TTLS for TTLS, or WPA2_AUTH_TLS for EAP-TLS.
+#define EDUROAM_TEST_EAP_METHOD WPA2_AUTH_PEAP
+#define EDUROAM_TEST_EAP_IDENTITY "anonymous@university.example"
+#define EDUROAM_TEST_EAP_USERNAME "your-account@university.example"
+#define EDUROAM_TEST_EAP_PASSWORD "replace-with-your-password"
+
+// Add the CA certificate supplied by your university or eduroam CAT when
+// available. nullptr skips RADIUS server verification (test only).
+#define EDUROAM_TEST_EAP_CA_CERT nullptr
+
+// Data-path probes run once after connect.
+#define EDUROAM_TEST_DNS_HOST_COUNT 2
+#define EDUROAM_TEST_DNS_HOSTS { "www.baidu.com", "www.github.com" }
+#define EDUROAM_TEST_TCP_HOST "www.baidu.com"
+#define EDUROAM_TEST_TCP_PORT 80

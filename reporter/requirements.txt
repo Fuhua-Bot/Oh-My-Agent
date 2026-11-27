@@ -1,0 +1,4 @@
+# AgentMon reporter dependencies.
+# The MQTT daemon needs only paho-mqtt; pyserial is optional (USB serial
+# debug modes of agentmon_reporter.py on the machine plugged into the board).
+paho-mqtt>=2.0

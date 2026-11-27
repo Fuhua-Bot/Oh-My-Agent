@@ -1,0 +1,16 @@
+# systemd *user* service for the AgentMon reporter daemon.
+# install.sh fills in @BROKER@/@PORT@ and copies this to
+# ~/.config/systemd/user/agentmon.service, then enables it.
+
+[Unit]
+Description=AgentMon reporter daemon (agent hooks -> MQTT)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=%h/.agentmon/agentmon_daemon.py --broker @BROKER@ --port @PORT@
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

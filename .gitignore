@@ -1,0 +1,13 @@
+# build artifacts
+.pio/
+firmware_bin/
+__pycache__/
+
+# real credentials — copy from the .example templates
+firmware/agentmon_mqtt/agentmon_mqtt_config.h
+firmware/eduroam_test/eduroam_test_config.h
+
+# local runtime state
+reporter/events.log
+.claude/
+.vscode/

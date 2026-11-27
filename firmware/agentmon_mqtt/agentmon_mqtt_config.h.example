@@ -1,0 +1,18 @@
+#pragma once
+
+// Template for agentmon_mqtt_config.h (copy, then fill in your settings).
+// agentmon_mqtt_config.h is ignored by Git because it contains credentials.
+
+#define AM_WIFI_SSID "eduroam"
+#define AM_WIFI_HOSTNAME "agentmon-c5"
+
+// Common eduroam setup: PEAP + MSCHAPv2.
+// Use WPA2_AUTH_TTLS for TTLS, or WPA2_AUTH_TLS for EAP-TLS.
+#define AM_EAP_METHOD WPA2_AUTH_PEAP
+#define AM_EAP_IDENTITY "anonymous@university.example"
+#define AM_EAP_USERNAME "your-account@university.example"
+#define AM_EAP_PASSWORD "replace-with-your-password"
+#define AM_EAP_CA_CERT nullptr
+
+#define AM_MQTT_HOST "192.168.1.10"
+#define AM_MQTT_PORT 1884
